@@ -9,6 +9,7 @@ les fichiers de l’application sont séparés dans `toolbox/`.
 Depuis Batocera, lancez l’installateur avec :
 
 ```bash
+# Commande d’installation :
 curl -fsSL https://raw.githubusercontent.com/DreamerCG/toolbox/main/install.sh | bash
 ```
 

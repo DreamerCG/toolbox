@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+# Installation depuis Batocera : curl -fsSL https://raw.githubusercontent.com/DreamerCG/toolbox/main/install.sh | bash
 REPOSITORY="DreamerCG/toolbox"
 BRANCH="main"
 PORTS_DIR="/userdata/roms/ports"
